@@ -100,6 +100,18 @@
     align-items: center;
     justify-content: center;
 }
+@media (max-width:615px) {
+    #herald{
+        width: fit-content;
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    
+}
 </style>
 
 <body>
@@ -152,10 +164,10 @@
 
     </div>
     <br><br><br>
-    <center><div style="width: 500px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center;">
+    <center><div  id="herald" style="width: fit-content">
         <h1>The Coffee Herald</h1>
         <br>
-        <p style="font-size: 24px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit,sed do eiusmod tempor incididunt ut labore et dolore</p>
+        <p style="font-size: 24px;">Lorem ipsum dolor sit amet, consectetur adipiscing <br> elit,sed do eiusmod tempor incididunt ut labore et <br> dolore</p>
        
     </div>
 </center>
